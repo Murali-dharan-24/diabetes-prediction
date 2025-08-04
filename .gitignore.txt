@@ -1,0 +1,14 @@
+# Ignore data files and datasets
+data/
+*.csv
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+
+# Ignore log or system files
+*.log
